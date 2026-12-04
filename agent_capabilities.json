@@ -1,0 +1,12 @@
+{
+  "agent_type": "wrapper",
+  "agents": [
+    {
+      "name": "chrysalis",
+      "description": "Wraps any raw shellcode payload into a native Windows EXE — either a windowless WinMain loader or a Windows service binary.",
+      "supported_os": ["Windows"],
+      "file_extension": "exe",
+      "wrapper": true
+    }
+  ]
+}

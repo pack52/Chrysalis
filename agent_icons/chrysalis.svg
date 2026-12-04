@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500">
+  <defs>
+    <radialGradient id="bodyGrad" cx="45%" cy="35%" r="60%">
+      <stop offset="0%"   stop-color="#c8e86a"/>
+      <stop offset="40%"  stop-color="#6abf4b"/>
+      <stop offset="100%" stop-color="#2a6b2a"/>
+    </radialGradient>
+    <radialGradient id="shineGrad" cx="38%" cy="28%" r="45%">
+      <stop offset="0%"   stop-color="#eeffa0" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#eeffa0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   stop-color="#ffd700"/>
+      <stop offset="100%" stop-color="#b8860b"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Stem / thread -->
+  <line x1="250" y1="30" x2="250" y2="90" stroke="#8b7355" stroke-width="4" stroke-linecap="round"/>
+  <!-- Small attachment knob -->
+  <ellipse cx="250" cy="88" rx="7" ry="5" fill="#6b5a3a"/>
+
+  <!-- Main chrysalis body -->
+  <path d="
+    M 250 95
+    C 220 100, 170 130, 155 180
+    C 135 240, 140 310, 160 355
+    C 175 390, 210 420, 250 425
+    C 290 420, 325 390, 340 355
+    C 360 310, 365 240, 345 180
+    C 330 130, 280 100, 250 95
+    Z"
+    fill="url(#bodyGrad)"
+    filter="url(#glow)"
+  />
+
+  <!-- Specular highlight -->
+  <path d="
+    M 250 95
+    C 220 100, 170 130, 155 180
+    C 135 240, 140 310, 160 355
+    C 175 390, 210 420, 250 425
+    C 290 420, 325 390, 340 355
+    C 360 310, 365 240, 345 180
+    C 330 130, 280 100, 250 95
+    Z"
+    fill="url(#shineGrad)"
+  />
+
+  <!-- Segmentation lines -->
+  <path d="M 158 220 Q 250 215 342 220" fill="none" stroke="#2a6b2a" stroke-width="2.5" stroke-opacity="0.6"/>
+  <path d="M 150 265 Q 250 258 350 265" fill="none" stroke="#2a6b2a" stroke-width="2.5" stroke-opacity="0.6"/>
+  <path d="M 152 310 Q 250 302 348 310" fill="none" stroke="#2a6b2a" stroke-width="2.5" stroke-opacity="0.6"/>
+  <path d="M 158 352 Q 250 344 342 352" fill="none" stroke="#2a6b2a" stroke-width="2" stroke-opacity="0.5"/>
+
+  <!-- Gold dots along the top ridge (characteristic monarch chrysalis detail) -->
+  <circle cx="250" cy="108" r="5.5" fill="url(#goldGrad)" filter="url(#glow)"/>
+  <circle cx="233" cy="115" r="4"   fill="url(#goldGrad)" filter="url(#glow)"/>
+  <circle cx="267" cy="115" r="4"   fill="url(#goldGrad)" filter="url(#glow)"/>
+  <circle cx="218" cy="126" r="3.5" fill="url(#goldGrad)"/>
+  <circle cx="282" cy="126" r="3.5" fill="url(#goldGrad)"/>
+
+  <!-- Wing-pad ridge on lower body -->
+  <path d="M 175 290 Q 200 280, 250 278 Q 300 280, 325 290"
+        fill="none" stroke="#4a9a4a" stroke-width="3" stroke-opacity="0.5"/>
+</svg>

@@ -1,0 +1,7 @@
+{
+  "exclude_payload_type": [],
+  "exclude_c2_profiles": [],
+  "exclude_documentation_payload": [],
+  "exclude_documentation_c2": [],
+  "exclude_agent_capabilities": []
+}
